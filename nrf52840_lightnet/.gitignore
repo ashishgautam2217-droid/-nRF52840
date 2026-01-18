@@ -1,0 +1,15 @@
+# Build outputs
+_build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
